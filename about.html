@@ -366,20 +366,29 @@
 </head>
 <body>
 
-<nav class="xc-nav" role="navigation" aria-label="Main navigation">
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="xc-nav" aria-label="Main navigation">
   <div class="xc-nav__inner">
     <a href="index.html" class="xc-nav__logo xc-nav__logo--img" aria-label="Xencore Global home">
       <img src="assets/xencore-logo.png" alt="Xencore Global" class="xc-logo-img" width="184" height="40">
     </a>
+
     <div class="xc-nav__links" id="xc-nav-links">
-      <a href="index.html"          class="xc-nav__link">Home</a>
-      <a href="what-we-build.html"  class="xc-nav__link">What we build</a>
-      <a href="about.html"          class="xc-nav__link is-active">About</a>
-      <a href="#contact"            class="btn btn--primary" style="font-size:13px;padding:8px 18px">Get in touch</a>
+      <a href="index.html" class="xc-nav__link">Home</a>
+      <a href="index.html#enterprise-services" class="xc-nav__link">Enterprise services</a>
+      <a href="index.html#products" class="xc-nav__link">Software &amp; products</a>
+      <a href="what-we-build.html" class="xc-nav__link">What we build</a>
+      <a href="about.html" class="xc-nav__link is-active" aria-current="page">About</a>
+      <a href="about.html#contact" class="btn btn--primary xc-nav__cta-d">Get in touch</a>
     </div>
-    <button class="xc-nav__toggle" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleNav(this)">&#9776;</button>
+
+    <div class="xc-nav__actions">
+      <a href="about.html#contact" class="btn btn--primary xc-nav__cta-m">Get in touch</a>
+      <button type="button" class="xc-nav__toggle" id="xc-nav-toggle" aria-controls="xc-nav-links" aria-expanded="false">Menu</button>
+    </div>
   </div>
 </nav>
+<div id="main" tabindex="-1"></div>
 
 
 <!-- PAGE HERO -->
@@ -441,6 +450,11 @@
         field polygon management, satellite monitoring, carbon credit calculation,
         and Verra-standard reporting. Technology that turns environmental intent
         into verifiable, auditable impact.
+      </p>
+      <p>
+        Our next step is <strong>Forge Business DNA</strong>, currently in development: a way to connect
+        enterprise data, relationships and activity into one model, so that possible issues can be
+        reviewed with evidence by the people who know the business.
       </p>
       <p>
         We are a small team with a long track record and a broad technology
@@ -670,15 +684,6 @@
             linkedin.com/company/xencore-global-limited
           </a>
         </div>
-        <div class="contact__detail-item">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-          </svg>
-          <a href="https://github.com/xencore-global"
-             target="_blank" rel="noopener">
-            github.com/xencore-global
-          </a>
-        </div>
       </div>
     </div>
 
@@ -734,6 +739,7 @@
             <option value="erp">Infor ERP &amp; data services</option>
             <option value="diary">Diary — AI conversation data</option>
             <option value="forge">Forge — AI decision platform</option>
+            <option value="business-dna">Forge Business DNA — pilot enquiry</option>
             <option value="ai-solutions">AI solutions &amp; custom development</option>
             <option value="microsoft-platform">Microsoft Power Platform</option>
 
@@ -772,65 +778,84 @@
 
 
 <!-- FOOTER -->
-<footer class="xc-footer" role="contentinfo">
+<footer class="xc-footer">
   <div class="xc-footer__inner">
+
     <div>
-      <a href="index.html" class="xc-nav__logo xc-nav__logo--img" style="margin-bottom:14px;display:inline-flex">
+      <a href="index.html" class="xc-nav__logo xc-nav__logo--img" style="margin-bottom:14px;display:inline-flex" aria-label="Xencore Global home">
         <img src="assets/xencore-logo.png" alt="Xencore Global" class="xc-logo-img" width="184" height="40">
       </a>
-      <p class="xc-footer__brand-desc">Enterprise data, AI conversations, and environmental solutions. Built with Swiss precision. Founded 2003.</p>
-      <address class="xc-footer__address">Roosstrasse 53<br>8832 Wollerau<br>Switzerland</address>
+      <p class="xc-footer__brand-desc">
+        Enterprise data, AI conversations, and environmental solutions.
+        Built with Swiss precision. Founded 2003.
+      </p>
+      <address class="xc-footer__address">
+        Roosstrasse 53<br>
+        8832 Wollerau<br>
+        Switzerland
+      </address>
     </div>
+
     <div>
-      <div class="xc-footer__col-title">Products</div>
+      <div class="xc-footer__col-title">Enterprise services</div>
       <div class="xc-footer__col-links">
-        <a href="https://diary.projectcoachai.com">Diary — AI Conversations</a>
-        <a href="https://forge.projectcoachai.com">Forge — AI Platform</a>
-        <a href="https://forge.projectcoachai.com/broadcast">Sweep — AI Research</a>
-        <a href="https://forge.projectcoachai.com/excel">Excel — Spreadsheet Analysis</a>
-        <a href="https://forge.projectcoachai.com/documents">Documents — Document Analysis</a>
-        <a href="private-ai-workspace.html">AI Workspace for Law Firms</a>
-        <a href="what-we-build.html#ai-solutions">AI Solutions &amp; Consulting</a>
-        <a href="what-we-build.html#erp">Infor ERP Services</a>
-        <a href="what-we-build.html#staffing">Staffing</a>
+        <a href="what-we-build.html#erp">Infor ERP</a>
+        <a href="index.html#data-management">Data management &amp; migration</a>
+        <a href="what-we-build.html#erp">Integration &amp; APIs</a>
+        <a href="what-we-build.html#ai-solutions">AI solutions &amp; consulting</a>
+        <a href="what-we-build.html#staffing">Specialist staffing</a>
+        <a href="private-ai-workspace.html">AI workspace for law firms</a>
       </div>
     </div>
+
+    <div>
+      <div class="xc-footer__col-title">Epistemorph</div>
+      <div class="xc-footer__col-links">
+        <a href="https://epistemorph.com" target="_blank" rel="noopener">Forge</a>
+        <a href="https://epistemorph.com/excel" target="_blank" rel="noopener">Forge Excel</a>
+        <a href="https://epistemorph.com/documents" target="_blank" rel="noopener">Documents</a>
+        <a href="https://epistemorph.com/broadcast" target="_blank" rel="noopener">Sweep</a>
+        <a href="https://diary.epistemorph.com" target="_blank" rel="noopener">Diary</a>
+        <a href="index.html#business-dna">Forge Business DNA (in development)</a>
+      </div>
+    </div>
+
     <div>
       <div class="xc-footer__col-title">Company</div>
       <div class="xc-footer__col-links">
         <a href="about.html">About us</a>
-        <a href="#locations">Locations</a>
-        <a href="#jobs">Jobs</a>
-        <a href="#contact">Contact</a>
+        <a href="about.html#locations">Locations</a>
+        <a href="about.html#jobs">Jobs</a>
+        <a href="about.html#contact">Contact</a>
         <a href="https://www.linkedin.com/company/xencore-global-limited/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
+
     <div>
-      <div class="xc-footer__col-title">Partners</div>
+      <div class="xc-footer__col-title">Legal</div>
       <div class="xc-footer__col-links">
-        <a href="https://www.infor.com" target="_blank" rel="noopener">Infor</a>
-        <a href="https://aws.amazon.com" target="_blank" rel="noopener">AWS</a>
-        <a href="https://azure.microsoft.com" target="_blank" rel="noopener">Microsoft Azure</a>
-        <a href="https://www.salesforce.com" target="_blank" rel="noopener">Salesforce</a>
-        <a href="https://www.servicenow.com" target="_blank" rel="noopener">ServiceNow</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="privacy.html">Privacy Policy</a>
       </div>
     </div>
+
   </div>
+
   <div class="xc-footer__bottom">
-    <div class="xc-footer__copy">&copy; 2026 Xencore Global GmbH, Roosstrasse 53, 8832 Wollerau, Switzerland · UID CHE-440.094.185. All rights reserved.</div>
-    <nav class="xc-footer__legal" aria-label="Legal links">
-      <a href="impressum.html">Impressum</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </nav>
+    <div class="xc-footer__copy">
+      &copy; 2026 Xencore Global GmbH, Roosstrasse 53, 8832 Wollerau, Switzerland · UID CHE-440.094.185. All rights reserved.
+    </div>
   </div>
 </footer>
 
 <script>
-function toggleNav(btn) {
-  const links = document.getElementById('xc-nav-links');
-  const isOpen = links.classList.toggle('is-open');
-  btn.setAttribute('aria-expanded', isOpen);
-}
+// Pre-select the topic from a link such as about.html?topic=erp#contact (only known option values are accepted).
+(function () {
+  var want = new URLSearchParams(window.location.search).get('topic');
+  var sel = document.getElementById('topic');
+  if (!want || !sel) return;
+  for (var i = 0; i < sel.options.length; i++) { if (sel.options[i].value === want) { sel.value = want; break; } }
+})();
 
 async function handleSubmit(e) {
   e.preventDefault();
@@ -869,5 +894,6 @@ async function handleSubmit(e) {
 }
 </script>
 
+<script src="assets/nav.js" defer></script>
 </body>
 </html>
