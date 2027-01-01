@@ -3,944 +3,397 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Xencore Global GmbH — Enterprise Data. ERP Expertise. AI Conversations.</title>
-<meta name="description" content="Xencore Global GmbH builds Diary, Forge, Sweep, Excel and Documents, a suite of AI tools that turn conversations and files into usable data, and delivers Infor ERP solutions. Headquartered in Wollerau, Switzerland.">
+<title>Xencore Global | Enterprise Data, Infor ERP &amp; Applied AI</title>
+<meta name="description" content="Swiss enterprise technology company specialising in Infor ERP, data management and migration, integration and applied AI. Discover Epistemorph and our developing Business DNA initiative.">
 <link rel="stylesheet" href="style.css">
 <style>
 /* ---- PAGE-SPECIFIC: HOME ---------------------------------- */
+.hm-inner { max-width: 1160px; margin: 0 auto; padding: 0 32px; }
+.hm-section { padding: 96px 0; border-top: 1px solid var(--bdr-1); }
+.hm-h2 { font-family: var(--font-display); font-size: clamp(26px, 3.2vw, 38px); font-weight: 700; color: var(--tx-primary); line-height: 1.15; margin-top: 10px; text-wrap: balance; }
+.hm-lead { font-size: 17px; color: var(--tx-secondary); line-height: 1.7; max-width: 640px; margin-top: 16px; }
+.hm-h3 { font-family: var(--font-display); font-size: 19px; font-weight: 700; color: var(--tx-primary); line-height: 1.25; margin-bottom: 10px; }
+.hm-p { font-size: 15px; color: var(--tx-secondary); line-height: 1.75; }
+.hm-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
+.hm-status { display: inline-block; font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--xc-orange); }
 
 /* Hero */
-.hero {
-  padding: 96px 0 80px;
-  position: relative;
-  overflow: hidden;
-}
-.hero::before {
-  content: '';
-  position: absolute;
-  top: -120px; right: -200px;
-  width: 600px; height: 600px;
-  background: radial-gradient(circle, rgba(232,101,42,0.06) 0%, transparent 65%);
-  pointer-events: none;
-}
-.hero__inner {
-  max-width: 1160px;
-  margin: 0 auto;
-  padding: 0 32px;
-}
-.hero__label {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 5px 12px;
-  border: 1px solid var(--bdr-2);
-  border-radius: 999px;
-  font-size: 11px;
-  color: var(--tx-muted);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  margin-bottom: 32px;
-}
-.hero__label span { color: var(--xc-orange); }
+.hm-hero { padding: 72px 0 72px; position: relative; overflow: hidden; }
+.hm-hero::before { content: ''; position: absolute; top: -140px; right: -200px; width: 620px; height: 620px; background: radial-gradient(circle, rgba(232,101,42,0.07) 0%, transparent 65%); pointer-events: none; }
+.hm-hero__title { font-family: var(--font-display); font-size: clamp(36px, 5.2vw, 68px); font-weight: 800; color: var(--tx-primary); line-height: 1.04; letter-spacing: -0.02em; margin: 18px 0 24px; }
+.hm-hero__title span { display: block; }
+.hm-hero__title .hm-accent { color: var(--xc-orange); }
+.hm-hero__body { font-size: 18px; color: var(--tx-secondary); line-height: 1.7; max-width: 640px; }
 
-.hero__headline {
-  font-family: var(--font-display);
-  font-size: clamp(32px, 4.4vw, 56px);
-  font-weight: 800;
-  color: var(--tx-primary);
-  line-height: 1.05;
-  letter-spacing: -0.02em;
-  max-width: 800px;
-  margin-bottom: 24px;
-}
-.hero__headline em {
-  font-style: normal;
-  color: var(--xc-orange);
-}
-.hero__headline .line-green {
-  color: var(--xc-green-light);
-}
+/* Services */
+.hm-grid { display: grid; gap: 16px; margin-top: 44px; }
+.hm-grid--3 { grid-template-columns: repeat(3, 1fr); }
+.hm-grid--2 { grid-template-columns: repeat(2, 1fr); }
+.hm-card { background: var(--surf-1); border: 1px solid var(--bdr-2); border-radius: var(--r-xl); padding: 28px; display: flex; flex-direction: column; }
+.hm-card--accent { border-color: var(--xc-orange); background: linear-gradient(180deg, var(--xc-orange-dim), var(--surf-1) 70%); }
+.hm-card .hm-p { flex: 1; margin-bottom: 20px; font-size: 14.5px; }
+.hm-link { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 500; color: var(--xc-orange); min-height: 44px; }
+.hm-link:hover { text-decoration: underline; }
+.hm-link--plain { color: var(--tx-secondary); }
+.hm-link--plain:hover { color: var(--tx-primary); }
 
-.hero__sub {
-  font-size: 18px;
-  color: var(--tx-secondary);
-  line-height: 1.7;
-  max-width: 520px;
-  margin-bottom: 40px;
-}
+/* Data management */
+.hm-data { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+.hm-flow { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 6px; margin: 28px 0 8px; }
+.hm-flow li { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; background: var(--surf-2); border: 1px solid var(--bdr-3); border-radius: 999px; font-size: 14px; color: var(--tx-primary); }
+.hm-flow li:not(:last-child)::after { content: '\2192'; color: var(--xc-orange); margin-left: 6px; }
+.hm-note { margin-top: 20px; padding: 16px 20px; border-left: 3px solid var(--xc-orange); background: var(--surf-1); border-radius: 0 var(--r-md) var(--r-md) 0; font-size: 14.5px; color: var(--tx-secondary); line-height: 1.7; }
+.hm-note strong { color: var(--tx-primary); font-weight: 500; }
+.hm-cases { display: grid; gap: 16px; }
+.hm-inline-link { display: inline-block; margin-top: 6px; padding: 10px 0; min-height: 44px; font-size: 14px; color: var(--xc-orange); text-decoration: underline; text-underline-offset: 3px; }
+.hm-inline-link:hover { color: var(--tx-primary); }
 
-.hero__actions {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
+/* Ecosystem */
+.hm-cap { background: var(--surf-1); border: 1px solid var(--bdr-2); border-radius: var(--r-xl); padding: 24px 26px; display: flex; flex-direction: column; }
+.hm-cap .hm-h3 { font-size: 17px; margin-bottom: 8px; }
+.hm-cap .hm-p { flex: 1; font-size: 14.5px; margin-bottom: 14px; }
+.hm-cap--dna { border-style: dashed; border-color: var(--bdr-3); }
 
-/* Products intro section */
-.products {
-  padding: 80px 0 96px;
-}
-.products__head {
-  max-width: 1160px;
-  margin: 0 auto;
-  padding: 0 32px;
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  margin-bottom: 36px;
-  gap: 24px;
-  flex-wrap: wrap;
-}
-.products__title {
-  font-family: var(--font-display);
-  font-size: clamp(22px, 3vw, 30px);
-  font-weight: 700;
-  color: var(--tx-primary);
-  margin-top: 8px;
-}
-.products__grid-wrap {
-  max-width: 1160px;
-  margin: 0 auto;
-  padding: 0 32px;
-}
+/* Forge Excel surfaces */
+.hm-surface .hm-status { margin-bottom: 10px; color: var(--tx-secondary); }
 
-/* Stats row */
-.stats {
-  border-top: 1px solid var(--bdr-1);
-  border-bottom: 1px solid var(--bdr-1);
-  padding: 0;
-}
-.stats__inner {
-  max-width: 1160px;
-  margin: 0 auto;
-  padding: 0 32px;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-}
-.stat {
-  padding: 36px 24px;
-  border-right: 1px solid var(--bdr-1);
-  text-align: center;
-}
-.stat:last-child { border-right: none; }
-.stat__num {
-  font-family: var(--font-display);
-  font-size: 34px;
-  font-weight: 800;
-  color: var(--tx-primary);
-  line-height: 1;
-  margin-bottom: 6px;
-}
-.stat__num span { color: var(--xc-orange); }
-.stat__label {
-  font-size: 12px;
-  color: var(--tx-muted);
-  line-height: 1.5;
-}
+/* Business DNA */
+.hm-dna-top { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: start; }
+.hm-sub { font-family: var(--font-display); font-size: 19px; font-weight: 600; color: var(--tx-primary); margin: 18px 0 14px; line-height: 1.35; }
+.hm-caps { list-style: none; display: grid; gap: 14px; }
+.hm-caps li { padding: 18px 20px; background: var(--surf-1); border: 1px solid var(--bdr-2); border-radius: var(--r-lg); font-size: 14.5px; color: var(--tx-secondary); line-height: 1.65; }
+.hm-caps strong { display: block; color: var(--tx-primary); font-weight: 500; font-size: 15px; margin-bottom: 2px; }
+.hm-figure { margin-top: 48px; }
+.hm-dna { display: grid; grid-template-columns: 1.15fr auto 1fr auto 1.1fr auto 1fr; gap: 10px; align-items: center; padding: 28px; background: var(--surf-1); border: 1px solid var(--bdr-2); border-radius: var(--r-xl); }
+.hm-dna__col { display: grid; gap: 8px; }
+.hm-dna__box { padding: 10px 14px; background: var(--surf-2); border: 1px solid var(--bdr-3); border-radius: var(--r-md); font-size: 13.5px; color: var(--tx-primary); line-height: 1.4; }
+.hm-dna__box--model { border-color: var(--xc-orange); background: var(--xc-orange-dim); text-align: center; padding: 22px 14px; font-weight: 500; }
+.hm-dna__box--review { text-align: center; padding: 22px 14px; border-color: var(--tx-secondary); }
+.hm-dna__arrow { color: var(--xc-orange); font-size: 20px; text-align: center; }
+.hm-figure figcaption { margin-top: 12px; font-size: 13.5px; color: var(--tx-secondary); }
+.hm-qual { margin-top: 20px; font-size: 14px; color: var(--tx-secondary); line-height: 1.7; max-width: 720px; }
 
-/* AI native section on home */
-.ai-native {
-  padding: 96px 0;
-  border-top: 1px solid var(--bdr-1);
-}
-.ai-native__inner {
-  max-width: 1160px;
-  margin: 0 auto;
-  padding: 0 32px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
-  align-items: start;
-}
-.ai-native__title {
-  font-family: var(--font-display);
-  font-size: clamp(24px, 2.8vw, 32px);
-  font-weight: 700;
-  color: var(--tx-primary);
-  line-height: 1.15;
-  margin-top: 10px;
-  margin-bottom: 20px;
-}
-.ai-native__title span { color: var(--xc-orange); }
-.ai-native__desc {
-  font-size: 15px;
-  color: var(--tx-secondary);
-  line-height: 1.8;
-  margin-bottom: 28px;
-}
-.ai-native__stack {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-.ai-native__stack-row {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-.ai-native__stack-label {
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: 0.10em;
-  text-transform: uppercase;
-  color: var(--tx-muted);
-}
-.ai-native__stack-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-.ai-native__stack-tag {
-  padding: 4px 12px;
-  background: var(--surf-2);
-  border: 1px solid var(--bdr-2);
-  border-radius: 999px;
-  font-size: 12px;
-  color: var(--tx-secondary);
-}
-.ai-native__stack-tag--orange {
-  border-color: var(--xc-orange-bdr);
-  color: var(--xc-orange);
-  background: var(--xc-orange-dim);
-}
-.ai-native__metrics {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1px;
-  background: var(--bdr-1);
-  border: 1px solid var(--bdr-1);
-  border-radius: var(--r-xl);
-  overflow: hidden;
-  margin-bottom: 24px;
-}
-.ai-native__metric {
-  background: var(--surf-1);
-  padding: 24px;
-  text-align: center;
-}
-.ai-native__metric-num {
-  font-family: var(--font-display);
-  font-size: 32px;
-  font-weight: 800;
-  color: var(--xc-orange);
-  line-height: 1;
-  margin-bottom: 4px;
-}
-.ai-native__metric-label {
-  font-size: 11px;
-  color: var(--tx-muted);
-  line-height: 1.5;
-}
-.ai-native__industries {
-  padding: 20px 24px;
-  background: var(--surf-1);
-  border: 1px solid var(--bdr-1);
-  border-radius: var(--r-xl);
-}
-.ai-native__industries-label {
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: 0.10em;
-  text-transform: uppercase;
-  color: var(--tx-muted);
-  margin-bottom: 12px;
-}
-.ai-native__industries-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-.ai-native__industries-tag {
-  padding: 3px 10px;
-  background: var(--surf-2);
-  border: 1px solid var(--bdr-2);
-  border-radius: 999px;
-  font-size: 11px;
-  color: var(--tx-muted);
-}
+/* AI solutions */
+.hm-ai { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: start; }
+.hm-tagrow { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.hm-tag { padding: 5px 12px; background: var(--surf-2); border: 1px solid var(--bdr-2); border-radius: 999px; font-size: 13px; color: var(--tx-secondary); }
+.hm-tag--orange { border-color: var(--xc-orange-bdr); background: var(--xc-orange-dim); color: var(--xc-orange); }
+.hm-label { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--tx-muted); margin-top: 24px; }
 
+/* Closing */
+.hm-close { text-align: center; }
+.hm-close .hm-lead { margin-left: auto; margin-right: auto; }
+.hm-close .hm-actions { justify-content: center; }
+
+@media (max-width: 1080px) {
+  .hm-dna { grid-template-columns: 1fr; }
+  .hm-dna__arrow { transform: rotate(90deg); }
+}
 @media (max-width: 960px) {
-  .ai-native__inner { grid-template-columns: 1fr; gap: 40px; }
-}
-
-  padding: 96px 0;
-  border-top: 1px solid var(--bdr-1);
-}
-.forge-feature__inner {
-  max-width: 1160px;
-  margin: 0 auto;
-  padding: 0 32px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
-  align-items: center;
-}
-.forge-feature__badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 4px 12px;
-  background: var(--xc-orange-dim);
-  border: 1px solid var(--xc-orange-bdr);
-  border-radius: 999px;
-  font-size: 11px;
-  color: var(--xc-orange);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  margin-bottom: 20px;
-}
-.forge-feature__title {
-  font-family: var(--font-display);
-  font-size: clamp(24px, 2.8vw, 32px);
-  font-weight: 700;
-  color: var(--tx-primary);
-  line-height: 1.15;
-  margin-bottom: 16px;
-}
-.forge-feature__title span { color: var(--xc-orange); }
-.forge-feature__desc {
-  font-size: 15px;
-  color: var(--tx-secondary);
-  line-height: 1.8;
-  margin-bottom: 28px;
-}
-.forge-feature__points {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-bottom: 32px;
-}
-.forge-feature__point {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 13px;
-  color: var(--tx-secondary);
-}
-.forge-feature__point-dot {
-  width: 6px; height: 6px;
-  border-radius: 50%;
-  background: var(--xc-orange);
-  flex-shrink: 0;
-}
-
-/* Forge product preview block */
-.forge-preview {
-  background: var(--surf-1);
-  border: 1px solid var(--bdr-2);
-  border-radius: var(--r-xl);
-  overflow: hidden;
-}
-.forge-preview__bar {
-  padding: 10px 16px;
-  background: var(--surf-2);
-  border-bottom: 1px solid var(--bdr-1);
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.forge-preview__dot {
-  width: 8px; height: 8px;
-  border-radius: 50%;
-  background: var(--bdr-3);
-}
-.forge-preview__url {
-  flex: 1;
-  font-size: 11px;
-  color: var(--tx-muted);
-  text-align: center;
-}
-.forge-preview__body { padding: 20px; }
-.forge-preview__question {
-  font-size: 13px;
-  color: var(--tx-primary);
-  padding: 10px 14px;
-  background: var(--surf-2);
-  border: 1px solid var(--bdr-2);
-  border-radius: var(--r-md);
-  margin-bottom: 14px;
-}
-.forge-preview__cards {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 6px;
-  margin-bottom: 10px;
-}
-.forge-preview__card {
-  background: var(--surf-3);
-  border: 1px solid var(--bdr-2);
-  border-radius: var(--r-md);
-  padding: 8px;
-}
-.forge-preview__card-head {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  margin-bottom: 5px;
-}
-.forge-preview__card-dot {
-  width: 6px; height: 6px;
-  border-radius: 50%;
-}
-.forge-preview__card-name {
-  font-size: 9px;
-  color: var(--tx-secondary);
-}
-.forge-preview__card-body {
-  font-size: 9px;
-  color: var(--tx-muted);
-  line-height: 1.5;
-}
-.forge-preview__consensus {
-  background: var(--surf-2);
-  border: 1px solid var(--bdr-2);
-  border-radius: var(--r-md);
-  padding: 8px 12px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-.forge-preview__consensus-label { font-size: 10px; color: var(--tx-secondary); }
-.forge-preview__consensus-score {
-  font-family: var(--font-display);
-  font-size: 20px;
-  font-weight: 700;
-  color: var(--xc-orange);
-}
-
-/* CTA band */
-.cta-band {
-  padding: 80px 0;
-  border-top: 1px solid var(--bdr-1);
-  text-align: center;
-}
-.cta-band__title {
-  font-family: var(--font-display);
-  font-size: clamp(22px, 2.6vw, 30px);
-  font-weight: 700;
-  color: var(--tx-primary);
-  margin-bottom: 10px;
-}
-.cta-band__sub {
-  font-size: 15px;
-  color: var(--tx-secondary);
-  margin-bottom: 28px;
-}
-.cta-band__actions {
-  display: flex;
-  gap: 12px;
-  justify-content: center;
-  flex-wrap: wrap;
-}
-
-@media (max-width: 960px) {
-  .stats__inner { grid-template-columns: repeat(2, 1fr); }
-  .stat:nth-child(2) { border-right: none; }
-  .stat:nth-child(3) { border-top: 1px solid var(--bdr-1); }
-  .stat:nth-child(4) { border-top: 1px solid var(--bdr-1); border-right: none; }
-  .forge-feature__inner { grid-template-columns: 1fr; gap: 40px; }
+  .hm-section { padding: 72px 0; }
+  .hm-grid--3 { grid-template-columns: repeat(2, 1fr); }
+  .hm-data, .hm-dna-top, .hm-ai { grid-template-columns: 1fr; gap: 40px; }
 }
 @media (max-width: 640px) {
-  .hero { padding: 64px 0 56px; }
-  .stats__inner { grid-template-columns: 1fr 1fr; }
-  .hero__inner { padding: 0 20px; }
-  .products__head { padding: 0 20px; }
-  .products__grid-wrap { padding: 0 20px; }
-  .forge-feature__inner { padding: 0 20px; }
+  .hm-inner { padding: 0 20px; }
+  .hm-hero { padding: 48px 0 56px; }
+  .hm-hero__body { font-size: 16.5px; }
+  .hm-grid--3, .hm-grid--2 { grid-template-columns: 1fr; }
+  .hm-card, .hm-cap { padding: 22px; }
+  .hm-dna { padding: 18px; }
 }
-.forge-feature__inner.container { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
-@media (max-width: 960px) { .forge-feature__inner.container { grid-template-columns: 1fr; gap: 40px; } }
 </style>
 <link rel="icon" type="image/png" href="assets/favicon.png">
 </head>
 <body>
-
-<nav class="xc-nav" role="navigation" aria-label="Main navigation">
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="xc-nav" aria-label="Main navigation">
   <div class="xc-nav__inner">
     <a href="index.html" class="xc-nav__logo xc-nav__logo--img" aria-label="Xencore Global home">
       <img src="assets/xencore-logo.png" alt="Xencore Global" class="xc-logo-img" width="184" height="40">
     </a>
 
     <div class="xc-nav__links" id="xc-nav-links">
-      <a href="index.html"          class="xc-nav__link is-active">Home</a>
-      <a href="what-we-build.html"  class="xc-nav__link">What we build</a>
-      <a href="about.html"          class="xc-nav__link">About</a>
-      <a href="about.html#contact"  class="btn btn--primary" style="font-size:13px;padding:8px 18px">Get in touch</a>
+      <a href="index.html" class="xc-nav__link is-active" aria-current="page">Home</a>
+      <a href="index.html#enterprise-services" class="xc-nav__link">Enterprise services</a>
+      <a href="index.html#products" class="xc-nav__link">Software &amp; products</a>
+      <a href="what-we-build.html" class="xc-nav__link">What we build</a>
+      <a href="about.html" class="xc-nav__link">About</a>
+      <a href="about.html#contact" class="btn btn--primary xc-nav__cta-d">Get in touch</a>
     </div>
 
-    <button class="xc-nav__toggle"
-            aria-label="Toggle navigation"
-            aria-expanded="false"
-            onclick="toggleNav(this)">
-      &#9776;
-    </button>
+    <div class="xc-nav__actions">
+      <a href="about.html#contact" class="btn btn--primary xc-nav__cta-m">Get in touch</a>
+      <button type="button" class="xc-nav__toggle" id="xc-nav-toggle" aria-controls="xc-nav-links" aria-expanded="false">Menu</button>
+    </div>
   </div>
 </nav>
-
+<main id="main">
 
 <!-- HERO -->
-<section class="hero" aria-labelledby="hero-headline">
-  <div class="hero__inner">
-
-    <div class="hero__label fade-up">
-      <span>Xencore Global GmbH</span>
-      &middot;
-      <span>Wollerau, Switzerland</span>
-      &middot;
-      <span>Est. 2003</span>
-    </div>
-
-    <h1 class="hero__headline fade-up fade-up-1" id="hero-headline">
-      Enterprise data.<br>
-      <em>ERP expertise.</em><br>
-      <span class="line-green">AI conversations.</span>
+<section class="hm-hero" aria-labelledby="hero-headline">
+  <div class="hm-inner">
+    <div class="eyebrow eyebrow--orange">Swiss expertise. Global delivery.</div>
+    <h1 class="hm-hero__title" id="hero-headline">
+      <span>Enterprise data.</span>
+      <span>ERP expertise.</span>
+      <span class="hm-accent">Applied intelligence.</span>
     </h1>
-
-    <p class="hero__sub fade-up fade-up-2">
-      Twenty years of Infor ERP expertise, applied to your data. Our own
-      suite of AI tools, Diary, Forge, Sweep, Excel and Documents, extends it to the data
-      inside AI conversations, spreadsheets and documents.
-      From Switzerland, deployed globally.
-    </p>
-
-    <div class="hero__actions fade-up fade-up-3">
-      <a href="what-we-build.html" class="btn btn--primary">
-        What we build
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <line x1="5" y1="12" x2="19" y2="12"/>
-          <polyline points="12 5 19 12 12 19"/>
-        </svg>
-      </a>
-      <a href="about.html#contact" class="btn btn--ghost">Get in touch</a>
+    <p class="hm-hero__body">For over twenty years, we have helped businesses implement, integrate, migrate and manage their enterprise data. Through Epistemorph, we bring that same discipline to analysing data, understanding business relationships and making better-informed decisions.</p>
+    <div class="hm-actions">
+      <a href="about.html?topic=erp#contact" class="btn btn--primary">Discuss your enterprise project</a>
+      <a href="https://epistemorph.com" class="btn btn--ghost" target="_blank" rel="noopener">Explore Epistemorph<span class="sr-only"> (opens in a new tab)</span></a>
     </div>
-
   </div>
 </section>
 
-
-<!-- CREDENTIAL STRIP -->
+<!-- CREDIBILITY STRIP -->
 <div class="xc-creds">
   <div class="xc-creds__inner">
-    <div class="xc-cred">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
-      </svg>
-      Official Infor Alliance &amp; Co-Seller Partner
-    </div>
-    <div class="xc-cred">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
-      </svg>
-      AI-native development — 8 models
-    </div>
-    <div class="xc-cred">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
-      </svg>
-      20+ years ERP expertise
-    </div>
+    <div class="xc-cred"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>20+ years of ERP expertise</div>
+    <div class="xc-cred"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Swiss headquarters</div>
+    <div class="xc-cred"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>Global delivery</div>
+    <div class="xc-cred"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>Official Infor Alliance &amp; Co-Seller Partner</div>
   </div>
 </div>
 
+<!-- ENTERPRISE SERVICES -->
+<section class="hm-section" id="enterprise-services" aria-labelledby="services-title">
+  <div class="hm-inner">
+    <div class="eyebrow eyebrow--orange">Enterprise services</div>
+    <h2 class="hm-h2" id="services-title">Enterprise technology, built on experience.</h2>
+    <p class="hm-lead">From ERP implementation to complex data migration and ongoing operations, we help businesses make their systems and data work better.</p>
 
-<!-- PRODUCTS -->
-<section class="products" aria-labelledby="products-title">
-  <div class="products__head">
-    <div>
-      <div class="eyebrow eyebrow--orange">What we build</div>
-      <h2 class="products__title" id="products-title">
-        A suite of AI tools.<br>One thread: data you can trust.
-      </h2>
-    </div>
-    <a href="what-we-build.html" class="btn btn--ghost">
-      See everything we build
-      <svg viewBox="0 0 24 24" aria-hidden="true" style="width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round">
-        <line x1="5" y1="12" x2="19" y2="12"/>
-        <polyline points="12 5 19 12 12 19"/>
-      </svg>
-    </a>
-  </div>
-
-  <div class="products__grid-wrap">
-    <div class="xc-product-grid">
-
-      <!-- ERP Services -->
-      <div class="xc-product-card">
-        <div class="xc-product-card__icon xc-product-card__icon--steel" aria-hidden="true">
-          <svg viewBox="0 0 24 24">
-            <rect x="2" y="3" width="20" height="14" rx="2"/>
-            <line x1="8" y1="21" x2="16" y2="21"/>
-            <line x1="12" y1="17" x2="12" y2="21"/>
-          </svg>
-        </div>
-        <div class="xc-product-card__tag xc-product-card__tag--steel">ERP Services</div>
-        <div class="xc-product-card__name">Infor ERP</div>
-        <div class="xc-product-card__desc">
-          Official Infor Alliance &amp; Co-Seller Partner. Infor LN, M3 and CloudSuite
-          implementation, data migration, integration, training, and managed support.
-          The ERP expertise that powers everything else we do.
-        </div>
-        <a href="what-we-build.html#erp"
-           class="xc-product-card__link xc-product-card__link--steel">
-          Our ERP services
-          <svg viewBox="0 0 24 24">
-            <line x1="5" y1="12" x2="19" y2="12"/>
-            <polyline points="12 5 19 12 12 19"/>
-          </svg>
-        </a>
-      </div>
-
-      <!-- Diary -->
-      <div class="xc-product-card">
-        <div class="xc-product-card__icon xc-product-card__icon--orange" aria-hidden="true">
-          <svg viewBox="0 0 24 24">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-            <polyline points="14 2 14 8 20 8"/>
-            <line x1="16" y1="13" x2="8" y2="13"/>
-            <line x1="16" y1="17" x2="8" y2="17"/>
-          </svg>
-        </div>
-        <div class="xc-product-card__tag xc-product-card__tag--orange">AI conversation data</div>
-        <div class="xc-product-card__name">Diary</div>
-        <div class="xc-product-card__desc">
-          Save your ChatGPT, Claude and Gemini conversations in one place. Diary finds the
-          tables, figures, sources and to-dos inside them, so you can search by meaning,
-          compare answers across AIs, chart a table, and keep a note of what you decided.
-        </div>
-        <a href="https://diary.projectcoachai.com"
-           class="xc-product-card__link xc-product-card__link--orange">
-          Try Diary
-          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </div>
-
-      <!-- Forge -->
-      <div class="xc-product-card">
-        <div class="xc-product-card__icon xc-product-card__icon--orange" aria-hidden="true">
-          <svg viewBox="0 0 24 24">
-            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
-          </svg>
-        </div>
-        <div class="xc-product-card__tag xc-product-card__tag--orange">AI Platform</div>
-        <div class="xc-product-card__name">Forge</div>
-        <div class="xc-product-card__desc">
-          The decision layer on top of AI. Ask one question and eight AI engines answer
-          at once, with perspectives, synthesis and a consensus score. Continue any saved
-          Diary conversation in Forge and keep a record of the decision.
-        </div>
-        <a href="https://forge.projectcoachai.com"
-           class="xc-product-card__link xc-product-card__link--orange">
-          Try Forge
-          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </div>
-
-      <!-- Forge Sweep -->
-      <div class="xc-product-card">
-        <div class="xc-product-card__icon xc-product-card__icon--orange" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        </div>
-        <div class="xc-product-card__tag xc-product-card__tag--orange">AI research</div>
-        <div class="xc-product-card__name">Forge Sweep</div>
-        <div class="xc-product-card__desc">
-          Ask one question and get perspectives from eight AI assistants at once, synthesised into one best answer. Stop opening five tabs.
-        </div>
-        <a href="https://forge.projectcoachai.com/broadcast"
-           class="xc-product-card__link xc-product-card__link--orange">
-          Try Sweep
-          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </div>
-
-      <!-- Forge Excel -->
-      <div class="xc-product-card">
-        <div class="xc-product-card__icon xc-product-card__icon--orange" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
-        </div>
-        <div class="xc-product-card__tag xc-product-card__tag--orange">Spreadsheet intelligence</div>
-        <div class="xc-product-card__name">Forge Excel</div>
-        <div class="xc-product-card__desc">
-          Upload an Excel or CSV file, or a PDF, and ask questions in plain English. Get analysis, charts and summaries without building formulas or pivot tables.
-        </div>
-        <a href="https://forge.projectcoachai.com/excel"
-           class="xc-product-card__link xc-product-card__link--orange">
-          Try Excel
-          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </div>
-
-      <!-- Forge Documents -->
-      <div class="xc-product-card">
-        <div class="xc-product-card__icon xc-product-card__icon--orange" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-        </div>
-        <div class="xc-product-card__tag xc-product-card__tag--orange">Document intelligence</div>
-        <div class="xc-product-card__name">Forge Documents</div>
-        <div class="xc-product-card__desc">
-          Upload a PDF or Word file and ask questions in plain English. Get answers that point to the exact section, ready to copy, export or share.
-        </div>
-        <a href="https://forge.projectcoachai.com/documents"
-           class="xc-product-card__link xc-product-card__link--orange">
-          Try Documents
-          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </div>
+    <div class="hm-grid hm-grid--3">
+      <article class="hm-card">
+        <h3 class="hm-h3">Infor ERP</h3>
+        <p class="hm-p">Implementation and support for Infor LN, M3 and CloudSuite, from assessment through go-live and ongoing operations.</p>
+        <a class="hm-link" href="what-we-build.html#erp">Infor ERP services</a>
+      </article>
+      <article class="hm-card hm-card--accent">
+        <h3 class="hm-h3">Enterprise data management &amp; migration</h3>
+        <p class="hm-p">Extract, profile, cleanse, map, validate and reconcile complex enterprise datasets. Prepare data for migration and day-to-day maintenance.</p>
+        <a class="hm-link" href="#data-management">Data management and migration</a>
+      </article>
+      <article class="hm-card">
+        <h3 class="hm-h3">Integration &amp; APIs</h3>
+        <p class="hm-p">Connect enterprise systems, applications and data sources through supported interfaces and integration services.</p>
+        <a class="hm-link" href="what-we-build.html#erp">Integration services</a>
+      </article>
+      <article class="hm-card">
+        <h3 class="hm-h3">AI solutions &amp; automation</h3>
+        <p class="hm-p">Purpose-built AI applications, Microsoft Power Platform solutions and automated business workflows.</p>
+        <a class="hm-link" href="what-we-build.html#ai-solutions">AI solutions and consulting</a>
+      </article>
+      <article class="hm-card">
+        <h3 class="hm-h3">Managed support &amp; training</h3>
+        <p class="hm-p">Flexible application support, knowledge transfer and training suited to operational needs.</p>
+        <a class="hm-link" href="what-we-build.html#erp">Support and training</a>
+      </article>
+      <article class="hm-card">
+        <h3 class="hm-h3">Specialist staffing</h3>
+        <p class="hm-p">Experienced ERP, integration, data and development specialists for projects and ongoing programmes.</p>
+        <a class="hm-link" href="what-we-build.html#staffing">Specialist staffing</a>
+      </article>
     </div>
   </div>
 </section>
 
-
-<!-- STATS -->
-<div class="stats">
-  <div class="stats__inner">
-    <div class="stat">
-      <div class="stat__num"><span>20</span>+</div>
-      <div class="stat__label">Years ERP<br>expertise</div>
+<!-- ENTERPRISE DATA MANAGEMENT -->
+<section class="hm-section" id="data-management" aria-labelledby="data-title">
+  <div class="hm-inner hm-data">
+    <div>
+      <div class="eyebrow eyebrow--orange">Enterprise data management</div>
+      <h2 class="hm-h2" id="data-title">From complex data to confident decisions.</h2>
+      <p class="hm-lead">Enterprise data is rarely ready for migration or change without review. We combine ERP experience, deterministic data checks and AI-assisted analysis to identify inconsistencies, prepare corrections and reconcile results.</p>
+      <ol class="hm-flow" aria-label="Our data workflow">
+        <li>Extract</li>
+        <li>Profile</li>
+        <li>Map &amp; cleanse</li>
+        <li>Validate</li>
+        <li>Review</li>
+        <li>Reconcile</li>
+      </ol>
+      <p class="hm-p">Operational corrections remain subject to client approval.</p>
+      <a class="hm-inline-link" href="#business-dna">Explore our Business DNA initiative</a>
+      <div class="hm-actions"><a href="about.html?topic=erp#contact" class="btn btn--primary">Discuss your data project</a></div>
     </div>
-    <div class="stat">
-      <div class="stat__num"><span>5</span></div>
-      <div class="stat__label">AI products<br>in our suite</div>
-    </div>
-    <div class="stat">
-      <div class="stat__num"><span>8</span></div>
-      <div class="stat__label">AIs supported<br>in Forge &amp; Sweep</div>
-    </div>
-    <div class="stat">
-      <div class="stat__num"><span>1</span></div>
-      <div class="stat__label">Swiss HQ<br>Global reach</div>
+    <div class="hm-cases">
+      <article class="hm-card">
+        <h3 class="hm-h3">Migration</h3>
+        <p class="hm-p">Source-to-target mapping, reference data, migration readiness and reconciliation.</p>
+      </article>
+      <article class="hm-card">
+        <h3 class="hm-h3">Operational data</h3>
+        <p class="hm-p">Item, customer and supplier master data, consistency checks and controlled maintenance.</p>
+      </article>
+      <p class="hm-note"><strong>Illustrative example.</strong> A team preparing a migration receives item and reference lists from several sources. Deterministic checks flag repeated records and identifiers that differ only in spacing, and the team reviews the listed rows before anything is imported.</p>
     </div>
   </div>
-</div>
+</section>
 
+<!-- EPISTEMORPH -->
+<section class="hm-section" id="products" aria-labelledby="products-title">
+  <div class="hm-inner">
+    <div class="eyebrow eyebrow--orange">Built by Xencore Global</div>
+    <h2 class="hm-h2" id="products-title">Epistemorph — Curiosity, transformed.</h2>
+    <p class="hm-lead">A connected ecosystem for working with AI, spreadsheets, documents and enterprise data. Analyse, compare, understand and retain what matters.</p>
 
-<!-- AI-NATIVE SECTION -->
-<section class="ai-native" aria-labelledby="ai-native-title">
-  <div class="ai-native__inner">
+    <div class="hm-grid hm-grid--3">
+      <article class="hm-cap">
+        <h3 class="hm-h3">Forge</h3>
+        <p class="hm-p">Explore multiple AI perspectives and synthesise insights.</p>
+        <a class="hm-link" href="https://epistemorph.com" target="_blank" rel="noopener">Explore Forge<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
+      <article class="hm-cap">
+        <h3 class="hm-h3">Forge Excel</h3>
+        <p class="hm-p">Analyse spreadsheets, compare datasets and identify inconsistencies with deterministic checks and AI-assisted interpretation.</p>
+        <a class="hm-link" href="#forge-excel">See Forge Excel</a>
+      </article>
+      <article class="hm-cap">
+        <h3 class="hm-h3">Documents</h3>
+        <p class="hm-p">Ask questions of supplied documents and review source references where available.</p>
+        <a class="hm-link" href="https://epistemorph.com/documents" target="_blank" rel="noopener">Explore Documents<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
+      <article class="hm-cap">
+        <h3 class="hm-h3">Sweep</h3>
+        <p class="hm-p">Research questions across AI perspectives.</p>
+        <a class="hm-link" href="https://epistemorph.com/broadcast" target="_blank" rel="noopener">Explore Sweep<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
+      <article class="hm-cap">
+        <h3 class="hm-h3">Diary &amp; Library</h3>
+        <p class="hm-p">Retain and organise knowledge for future use.</p>
+        <a class="hm-link" href="https://diary.epistemorph.com" target="_blank" rel="noopener">Explore Diary<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
+      <article class="hm-cap hm-cap--dna">
+        <h3 class="hm-h3">Forge Business DNA</h3>
+        <span class="hm-status">In development</span>
+        <p class="hm-p" style="margin-top:8px">A model of enterprise data relationships, designed to reveal possible data-quality and business issues for review.</p>
+        <a class="hm-link" href="#business-dna">About Business DNA</a>
+      </article>
+    </div>
 
+    <div class="hm-actions">
+      <a href="https://epistemorph.com" class="btn btn--primary" target="_blank" rel="noopener">Explore Epistemorph<span class="sr-only"> (opens in a new tab)</span></a>
+      <a href="https://epistemorph.com/excel" class="btn btn--ghost" target="_blank" rel="noopener">Explore Forge Excel<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- FORGE EXCEL -->
+<section class="hm-section" id="forge-excel" aria-labelledby="excel-title">
+  <div class="hm-inner">
+    <div class="eyebrow eyebrow--orange">Forge Excel</div>
+    <h2 class="hm-h2" id="excel-title">Your data. Your Excel. Your intelligence.</h2>
+    <p class="hm-lead">Work with spreadsheets in the browser or directly in Microsoft Excel, using Forge to examine data, compare files, identify inconsistencies and review proposed changes.</p>
+
+    <div class="hm-grid hm-grid--2">
+      <article class="hm-card hm-surface">
+        <span class="hm-status">Browser</span>
+        <h3 class="hm-h3">Forge Excel Web</h3>
+        <p class="hm-p">Open a spreadsheet in your browser and work with it straight away, with no installation.</p>
+        <a class="hm-link" href="https://epistemorph.com/excel" target="_blank" rel="noopener">Open Forge Excel Web<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
+      <article class="hm-card hm-surface">
+        <span class="hm-status">Microsoft Excel &middot; Beta</span>
+        <h3 class="hm-h3">Forge Excel Add-In</h3>
+        <p class="hm-p">Work with the workbook you already have open, from a task pane inside Excel.</p>
+        <a class="hm-link" href="https://epistemorph.com/get-addin" target="_blank" rel="noopener">Install guide for the Add-In<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FORGE BUSINESS DNA -->
+<section class="hm-section" id="business-dna" aria-labelledby="dna-title">
+  <div class="hm-inner">
+    <div class="hm-dna-top">
+      <div>
+        <div class="eyebrow eyebrow--orange">Forge Business DNA &middot; In development</div>
+        <h2 class="hm-h2" id="dna-title">Understand the DNA of your business.</h2>
+        <p class="hm-sub">Understand the business. Diagnose its data. Improve with evidence.</p>
+        <p class="hm-p">Every business has a unique pattern of data, relationships and activity. We are developing Forge Business DNA to bring together item masters, bills of materials, customers, suppliers and transaction history into a connected model of the business. The aim is to uncover inconsistencies, identify changes in purchasing behaviour and support better-informed decisions, with evidence that can be reviewed by the people who know the business.</p>
+      </div>
+      <ul class="hm-caps">
+        <li><strong>Understand the structure</strong>Connect approved master data and business relationships across datasets.</li>
+        <li><strong>Identify potential issues</strong>Examine inconsistent identifiers, missing references, BOM relationships and patterns of change.</li>
+        <li><strong>Support improvement</strong>Investigate purchasing activity and business patterns, review findings and assess proposed improvements before action.</li>
+      </ul>
+    </div>
+
+    <figure class="hm-figure">
+      <div class="hm-dna" aria-hidden="true">
+        <div class="hm-dna__col">
+          <div class="hm-dna__box">Item master</div>
+          <div class="hm-dna__box">Bill of materials</div>
+          <div class="hm-dna__box">Customers and suppliers</div>
+          <div class="hm-dna__box">Sales and purchase history</div>
+        </div>
+        <div class="hm-dna__arrow">&rarr;</div>
+        <div class="hm-dna__box hm-dna__box--model">Business DNA model</div>
+        <div class="hm-dna__arrow">&rarr;</div>
+        <div class="hm-dna__col">
+          <div class="hm-dna__box">Data-quality observations</div>
+          <div class="hm-dna__box">Business patterns</div>
+        </div>
+        <div class="hm-dna__arrow">&rarr;</div>
+        <div class="hm-dna__box hm-dna__box--review">Independent review</div>
+      </div>
+      <p class="sr-only">Item master, bill of materials, customers and suppliers, and sales and purchase history feed the Business DNA model. The model produces data-quality observations and business patterns. Both go to independent review.</p>
+      <figcaption>Conceptual model — illustrative, not a live product screen.</figcaption>
+    </figure>
+
+    <div class="hm-actions">
+      <a href="about.html?topic=business-dna#contact" class="btn btn--primary">Register interest in a pilot</a>
+      <a href="#data-management" class="btn btn--ghost">Discuss a data-quality project</a>
+    </div>
+    <p class="hm-qual">In development. Findings and proposed actions require independent validation by the responsible data owner. Pilot availability is subject to approval.</p>
+  </div>
+</section>
+
+<!-- AI SOLUTIONS -->
+<section class="hm-section" id="ai-solutions" aria-labelledby="ai-title">
+  <div class="hm-inner hm-ai">
     <div>
       <div class="eyebrow eyebrow--orange">AI solutions &amp; consulting</div>
-      <h2 class="ai-native__title" id="ai-native-title">
-        We don't just use AI.<br>We <span>build with it.</span>
-      </h2>
-      <p class="ai-native__desc">
-        Custom AI applications, Microsoft Power Platform solutions, and process automation —
-        delivered at a fraction of traditional software development cost and timeline.
-        From discovery workshop to production in weeks. Not months.
-      </p>
-      <p class="ai-native__desc" style="margin-top:-12px">
-        We're model-agnostic and platform-flexible. We select the right AI engine
-        for each problem, build the integration, and hand over something your team
-        can actually use — not a proof-of-concept that lives in a slide deck.
-      </p>
-      <div style="display:flex;gap:12px;flex-wrap:wrap">
-        <a href="what-we-build.html#ai-solutions" class="btn btn--primary">
-          See our AI services
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <line x1="5" y1="12" x2="19" y2="12"/>
-            <polyline points="12 5 19 12 12 19"/>
-          </svg>
-        </a>
-        <a href="about.html#contact" class="btn btn--ghost">Book a discovery workshop</a>
+      <h2 class="hm-h2" id="ai-title">We advise. We build. We deliver.</h2>
+      <p class="hm-lead">We design and develop custom applications, integrations and automated workflows using the right technologies for each business problem.</p>
+      <div class="hm-actions">
+        <a href="about.html?topic=ai-solutions#contact" class="btn btn--primary">Discuss an AI project</a>
+        <a href="about.html?topic=ai-solutions#contact" class="btn btn--ghost">Book a discovery workshop</a>
       </div>
     </div>
-
     <div>
-      <div class="ai-native__metrics">
-        <div class="ai-native__metric">
-          <div class="ai-native__metric-num">20+</div>
-          <div class="ai-native__metric-label">Years of<br>ERP delivery</div>
-        </div>
-        <div class="ai-native__metric">
-          <div class="ai-native__metric-num">5</div>
-          <div class="ai-native__metric-label">Own AI products<br>in our suite</div>
-        </div>
-        <div class="ai-native__metric">
-          <div class="ai-native__metric-num">8</div>
-          <div class="ai-native__metric-label">AI models<br>we build with</div>
-        </div>
-        <div class="ai-native__metric">
-          <div class="ai-native__metric-num">1</div>
-          <div class="ai-native__metric-label">Swiss team,<br>global delivery</div>
-        </div>
+      <div class="hm-label" style="margin-top:0">Microsoft Power Platform</div>
+      <div class="hm-tagrow">
+        <span class="hm-tag hm-tag--orange">Power Apps</span><span class="hm-tag hm-tag--orange">Power Automate</span><span class="hm-tag hm-tag--orange">Power BI</span><span class="hm-tag hm-tag--orange">Dataverse</span><span class="hm-tag hm-tag--orange">SharePoint</span><span class="hm-tag hm-tag--orange">Dynamics 365</span>
       </div>
-
-      <div class="ai-native__stack" style="margin-bottom:16px">
-        <div class="ai-native__stack-row">
-          <div class="ai-native__stack-label">Microsoft Power Platform</div>
-          <div class="ai-native__stack-tags">
-            <span class="ai-native__stack-tag ai-native__stack-tag--orange">Power Apps</span>
-            <span class="ai-native__stack-tag ai-native__stack-tag--orange">Power Automate</span>
-            <span class="ai-native__stack-tag ai-native__stack-tag--orange">Power BI</span>
-            <span class="ai-native__stack-tag ai-native__stack-tag--orange">Dataverse</span>
-            <span class="ai-native__stack-tag ai-native__stack-tag--orange">SharePoint</span>
-            <span class="ai-native__stack-tag ai-native__stack-tag--orange">Dynamics 365</span>
-          </div>
-        </div>
-        <div class="ai-native__stack-row">
-          <div class="ai-native__stack-label">AI models we build with</div>
-          <div class="ai-native__stack-tags">
-            <span class="ai-native__stack-tag">Claude</span>
-            <span class="ai-native__stack-tag">ChatGPT</span>
-            <span class="ai-native__stack-tag">Gemini</span>
-            <span class="ai-native__stack-tag">Meta AI</span>
-            <span class="ai-native__stack-tag">Grok</span>
-            <span class="ai-native__stack-tag">DeepSeek</span>
-            <span class="ai-native__stack-tag">Perplexity</span>
-            <span class="ai-native__stack-tag">Mistral</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="ai-native__industries">
-        <div class="ai-native__industries-label">Industries</div>
-        <div class="ai-native__industries-tags">
-          <span class="ai-native__industries-tag">Manufacturing</span>
-          <span class="ai-native__industries-tag">Banking</span>
-          <span class="ai-native__industries-tag">Legal</span>
-          <span class="ai-native__industries-tag">Food &amp; Beverage</span>
-          <span class="ai-native__industries-tag">Transportation</span>
-          <span class="ai-native__industries-tag">Technology</span>
-
-          <span class="ai-native__industries-tag">Bakery</span>
-          <span class="ai-native__industries-tag">Distribution</span>
-          <span class="ai-native__industries-tag">Professional Services</span>
-        </div>
+      <div class="hm-label">Industries</div>
+      <div class="hm-tagrow">
+        <span class="hm-tag">Manufacturing</span><span class="hm-tag">Banking</span><span class="hm-tag">Legal</span><span class="hm-tag">Food &amp; Beverage</span><span class="hm-tag">Transportation</span><span class="hm-tag">Technology</span><span class="hm-tag">Distribution</span><span class="hm-tag">Professional Services</span>
       </div>
     </div>
-
   </div>
 </section>
 
-
-<!-- FORGE FEATURE -->
-<section class="forge-feature" aria-labelledby="diary-title">
-  <div class="forge-feature__inner container">
-
-    <div>
-      <div class="forge-feature__badge">
-        <svg viewBox="0 0 24 24" style="width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:2" aria-hidden="true">
-          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
-        </svg>
-        Featured product
-      </div>
-      <h2 class="forge-feature__title" id="diary-title">
-        <span>Diary</span> —<br>
-        your AI conversations,<br>
-        turned into data.
-      </h2>
-      <p class="forge-feature__desc">
-        Save answers from ChatGPT, Claude, Gemini and more. Diary finds the
-        tables, figures, sources and to-dos inside them, so you can search,
-        compare and decide.
-      </p>
-      <div class="forge-feature__points">
-        <div class="forge-feature__point">
-          <div class="forge-feature__point-dot" aria-hidden="true"></div>
-          Save from any AI with the Chrome extension
-        </div>
-        <div class="forge-feature__point">
-          <div class="forge-feature__point-dot" aria-hidden="true"></div>
-          Search by meaning across every conversation
-        </div>
-        <div class="forge-feature__point">
-          <div class="forge-feature__point-dot" aria-hidden="true"></div>
-          Tables become charts, with Excel and CSV export
-        </div>
-        <div class="forge-feature__point">
-          <div class="forge-feature__point-dot" aria-hidden="true"></div>
-          Compare two AIs on the same question: shared figures, differences, sources
-        </div>
-        <div class="forge-feature__point">
-          <div class="forge-feature__point-dot" aria-hidden="true"></div>
-          Checklists become tasks. Add a note of what you decided.
-        </div>
-      </div>
-      <div style="display:flex;gap:12px;flex-wrap:wrap">
-        <a href="https://diary.projectcoachai.com"
-           class="btn btn--primary"
-           target="_blank" rel="noopener">
-          Try Diary
-        </a>
-        <a href="what-we-build.html#diary" class="btn btn--ghost">
-          Learn more
-        </a>
-      </div>
-    </div>
-
-    <!-- Product preview: Compare answers (figures from a real Diary comparison) -->
-    <div class="forge-preview" aria-hidden="true">
-      <div class="forge-preview__bar">
-        <div class="forge-preview__dot"></div>
-        <div class="forge-preview__dot"></div>
-        <div class="forge-preview__dot"></div>
-        <div class="forge-preview__url">diary.projectcoachai.com</div>
-      </div>
-      <div class="forge-preview__body">
-        <div class="forge-preview__question">
-          Compare answers: Windows laptops for a 6-person accounting firm
-        </div>
-        <div class="forge-preview__cards">
-          <div class="forge-preview__card">
-            <div class="forge-preview__card-head">
-              <div class="forge-preview__card-dot" style="background:#10A37F"></div>
-              <span class="forge-preview__card-name">ChatGPT</span>
-            </div>
-            <div class="forge-preview__card-body">Only in this answer: CHF 1,000 budget &middot; CHF 999 per laptop &middot; CHF 5,994 for six...</div>
-          </div>
-          <div class="forge-preview__card">
-            <div class="forge-preview__card-head">
-              <div class="forge-preview__card-dot" style="background:#E8652A"></div>
-              <span class="forge-preview__card-name">Claude</span>
-            </div>
-            <div class="forge-preview__card-body">Only in this answer: $1,099 &middot; $1,999 &middot; $949 &middot; $699 &middot; $1,889.99, plus 4 sources...</div>
-          </div>
-          <div class="forge-preview__card">
-            <div class="forge-preview__card-head">
-              <div class="forge-preview__card-dot" style="background:#C17D3C"></div>
-              <span class="forge-preview__card-name">Diary</span>
-            </div>
-            <div class="forge-preview__card-body">Table saved &middot; chart ready &middot; 4 checklist items added to My tasks...</div>
-          </div>
-        </div>
-        <div class="forge-preview__consensus">
-          <div>
-            <div class="forge-preview__consensus-label">Figures only one AI mentions</div>
-            <div style="font-size:10px;color:var(--tx-muted)">ChatGPT 3 &middot; Claude 5</div>
-          </div>
-          <div class="forge-preview__consensus-score">3 | 5</div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- CTA BAND -->
-<section class="cta-band" aria-labelledby="cta-title">
-  <div class="container">
-    <div class="eyebrow" style="margin-bottom:10px">Ready to start?</div>
-    <h2 class="cta-band__title" id="cta-title">
-      Partner with Xencore Global.
-    </h2>
-    <p class="cta-band__sub">
-      Whether you need ERP expertise, AI tooling, or environmental technology —
-      let's talk about what we can build together.
-    </p>
-    <div class="cta-band__actions">
+<!-- CLOSING CTA -->
+<section class="hm-section hm-close" aria-labelledby="close-title">
+  <div class="hm-inner">
+    <h2 class="hm-h2" id="close-title">Let's talk about what we can build together.</h2>
+    <p class="hm-lead">Whether you are planning an ERP migration, improving enterprise data, exploring business diagnostics or developing an AI-enabled workflow, tell us what you need.</p>
+    <div class="hm-actions">
       <a href="about.html#contact" class="btn btn--primary">Get in touch</a>
-      <a href="what-we-build.html" class="btn btn--ghost">Explore what we build</a>
+      <a href="#enterprise-services" class="btn btn--ghost">Explore our services</a>
     </div>
   </div>
 </section>
 
-
-<!-- FOOTER -->
-<footer class="xc-footer" role="contentinfo">
+</main>
+<footer class="xc-footer">
   <div class="xc-footer__inner">
 
     <div>
-      <a href="index.html" class="xc-nav__logo xc-nav__logo--img" style="margin-bottom:14px;display:inline-flex">
+      <a href="index.html" class="xc-nav__logo xc-nav__logo--img" style="margin-bottom:14px;display:inline-flex" aria-label="Xencore Global home">
         <img src="assets/xencore-logo.png" alt="Xencore Global" class="xc-logo-img" width="184" height="40">
       </a>
       <p class="xc-footer__brand-desc">
@@ -955,17 +408,26 @@
     </div>
 
     <div>
-      <div class="xc-footer__col-title">Products</div>
+      <div class="xc-footer__col-title">Enterprise services</div>
       <div class="xc-footer__col-links">
-        <a href="https://diary.projectcoachai.com">Diary — AI Conversations</a>
-        <a href="https://forge.projectcoachai.com">Forge — AI Platform</a>
-        <a href="https://forge.projectcoachai.com/broadcast">Sweep — AI Research</a>
-        <a href="https://forge.projectcoachai.com/excel">Excel — Spreadsheet Analysis</a>
-        <a href="https://forge.projectcoachai.com/documents">Documents — Document Analysis</a>
-        <a href="private-ai-workspace.html">AI Workspace for Law Firms</a>
-        <a href="what-we-build.html#ai-solutions">AI Solutions &amp; Consulting</a>
-        <a href="what-we-build.html#erp">Infor ERP Services</a>
-        <a href="what-we-build.html#staffing">Staffing</a>
+        <a href="what-we-build.html#erp">Infor ERP</a>
+        <a href="index.html#data-management">Data management &amp; migration</a>
+        <a href="what-we-build.html#erp">Integration &amp; APIs</a>
+        <a href="what-we-build.html#ai-solutions">AI solutions &amp; consulting</a>
+        <a href="what-we-build.html#staffing">Specialist staffing</a>
+        <a href="private-ai-workspace.html">AI workspace for law firms</a>
+      </div>
+    </div>
+
+    <div>
+      <div class="xc-footer__col-title">Epistemorph</div>
+      <div class="xc-footer__col-links">
+        <a href="https://epistemorph.com" target="_blank" rel="noopener">Forge</a>
+        <a href="https://epistemorph.com/excel" target="_blank" rel="noopener">Forge Excel</a>
+        <a href="https://epistemorph.com/documents" target="_blank" rel="noopener">Documents</a>
+        <a href="https://epistemorph.com/broadcast" target="_blank" rel="noopener">Sweep</a>
+        <a href="https://diary.epistemorph.com" target="_blank" rel="noopener">Diary</a>
+        <a href="index.html#business-dna">Forge Business DNA (in development)</a>
       </div>
     </div>
 
@@ -981,13 +443,10 @@
     </div>
 
     <div>
-      <div class="xc-footer__col-title">Partners</div>
+      <div class="xc-footer__col-title">Legal</div>
       <div class="xc-footer__col-links">
-        <a href="https://www.infor.com" target="_blank" rel="noopener">Infor</a>
-        <a href="https://aws.amazon.com" target="_blank" rel="noopener">AWS</a>
-        <a href="https://azure.microsoft.com" target="_blank" rel="noopener">Microsoft Azure</a>
-        <a href="https://www.salesforce.com" target="_blank" rel="noopener">Salesforce</a>
-        <a href="https://www.servicenow.com" target="_blank" rel="noopener">ServiceNow</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="privacy.html">Privacy Policy</a>
       </div>
     </div>
 
@@ -997,20 +456,8 @@
     <div class="xc-footer__copy">
       &copy; 2026 Xencore Global GmbH, Roosstrasse 53, 8832 Wollerau, Switzerland · UID CHE-440.094.185. All rights reserved.
     </div>
-    <nav class="xc-footer__legal" aria-label="Legal links">
-      <a href="impressum.html">Impressum</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </nav>
   </div>
 </footer>
-
-<script>
-function toggleNav(btn) {
-  const links = document.getElementById('xc-nav-links');
-  const isOpen = links.classList.toggle('is-open');
-  btn.setAttribute('aria-expanded', isOpen);
-}
-</script>
-
+<script src="assets/nav.js" defer></script>
 </body>
 </html>
